@@ -56,22 +56,6 @@ pip install geojson shapely pyperclip
 python main.py
 ```
 
-### **2. Select Tool**
-- Click **"GeoJSON to WKT"**
-
-### **3. Convert Data**
-```
-1. Select GeoJSON file OR paste JSON
-2. Click "Convert to WKT" 
-3. Copy WKT → Paste in PostGIS/QGIS/DB
-```
-
-### **Example Workflow**
-```
-Input: FeatureCollection (5 polygons)
-Output: GEOMETRYCOLLECTION(POLYGON(...), POLYGON(...), ...)
-```
-
 ---
 
 ## **Project Structure**
@@ -95,6 +79,7 @@ spatial-tools/
 | Tool | Input | Output | Features |
 |------|-------|--------|----------|
 | **GeoJSON to WKT** | `.geojson`, `.json` | **WKT** | Multi-feature → GeometryCollection |
+| **WKT to Bounds** | **WKT** | **WKT Bounds** | Get bounding box from WKT |
 | **Future Tools** | - | - | Easy to add! |
 
 ---
